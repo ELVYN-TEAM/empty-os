@@ -37,4 +37,4 @@ Get `empty-os.iso` from **[Releases](../../releases)**.
 
 ---
 
-<p align="center">Made by <b>Arian Pirehadi</b> · ELVYN TEAM</p>
+<p align="center">Made by <b>ELVYN-TEAM</b></p>
